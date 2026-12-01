@@ -1,0 +1,61 @@
+{
+  "absolute_tolerance_pp": 0.8,
+  "routes": [
+    {
+      "dataset": "NEU-DET",
+      "model": "RF-DETR-Small",
+      "pytorch_best_val_map50_95_pct": 44.26344633102417,
+      "tensorrt_fp32_val_map50_95_pct": 43.93411278641327,
+      "delta_pp": -0.3293335446108936
+    },
+    {
+      "dataset": "NEU-DET",
+      "model": "RF-DETR-Small (Pruned)",
+      "pytorch_best_val_map50_95_pct": 43.84341537952423,
+      "tensorrt_fp32_val_map50_95_pct": 43.56657314055974,
+      "delta_pp": -0.276842238964492
+    },
+    {
+      "dataset": "NEU-DET",
+      "model": "RF-DETR-Medium",
+      "pytorch_best_val_map50_95_pct": 43.47915053367615,
+      "tensorrt_fp32_val_map50_95_pct": 43.005071051899364,
+      "delta_pp": -0.4740794817767846
+    },
+    {
+      "dataset": "NEU-DET",
+      "model": "RF-DETR-Medium (Pruned)",
+      "pytorch_best_val_map50_95_pct": 42.91715919971466,
+      "tensorrt_fp32_val_map50_95_pct": 42.69212886075627,
+      "delta_pp": -0.22503033895839297
+    },
+    {
+      "dataset": "DsPCBSD+",
+      "model": "RF-DETR-Small",
+      "pytorch_best_val_map50_95_pct": 52.64285206794739,
+      "tensorrt_fp32_val_map50_95_pct": 52.47882312968972,
+      "delta_pp": -0.1640289382576654
+    },
+    {
+      "dataset": "DsPCBSD+",
+      "model": "RF-DETR-Small (Pruned)",
+      "pytorch_best_val_map50_95_pct": 52.47296690940857,
+      "tensorrt_fp32_val_map50_95_pct": 52.22420507398602,
+      "delta_pp": -0.2487618354225507
+    },
+    {
+      "dataset": "DsPCBSD+",
+      "model": "RF-DETR-Medium",
+      "pytorch_best_val_map50_95_pct": 53.63007187843323,
+      "tensorrt_fp32_val_map50_95_pct": 53.44286863174765,
+      "delta_pp": -0.18720324668557442
+    },
+    {
+      "dataset": "DsPCBSD+",
+      "model": "RF-DETR-Medium (Pruned)",
+      "pytorch_best_val_map50_95_pct": 53.41636538505554,
+      "tensorrt_fp32_val_map50_95_pct": 53.23631292855101,
+      "delta_pp": -0.1800524565045314
+    }
+  ]
+}

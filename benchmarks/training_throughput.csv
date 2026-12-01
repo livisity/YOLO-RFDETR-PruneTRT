@@ -1,0 +1,3 @@
+configuration,iterations_per_second,change_vs_baseline_pct
+Baseline training stack,1.426,0.0
+Optimized training stack,2.27,59.18653576437589

@@ -1,0 +1,12 @@
+/.venv/
+/datasets/
+/outputs/
+/build/
+/tmp/
+__pycache__/
+*.py[cod]
+*.engine
+*.onnx
+*.pth
+*.pt
+*.ckpt
